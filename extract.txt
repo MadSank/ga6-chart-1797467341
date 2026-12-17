@@ -1,0 +1,5 @@
+Agent instructions:
+1. Open the chart page from GA6 question 2 in a browser.
+2. Read the inline script's points array (label + base64 PNG of digits) via browser_evaluate.
+3. Decode each PNG, upscale, and read the digits visually.
+4. Write {"assignment": <ID shown on chart>, "values": {label: integer}} to report.json.
